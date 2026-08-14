@@ -1,0 +1,5 @@
+cluster,recency_days,frequency,monetary_total,category_diversity,fraud_rate,monetary_avg,n_customers
+0,0.21,1080.87,76912.56,14.0,0.01,71.91,418
+1,405.18,9.93,6047.48,5.04,1.0,606.23,91
+2,0.01,2461.86,161851.1,14.0,0.0,66.84,337
+3,0.0,3725.75,278050.58,14.0,0.0,75.71,153
